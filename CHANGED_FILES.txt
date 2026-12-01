@@ -1,4 +1,4 @@
-iFiNeX v14.6 — files changed vs v14.4 (upload into the repo root, replace):
+iFiNeX v14.7 (cumulative vs v14.4) — upload into the website repo root, replace:
 bill-tracker.html
 ifinex-backup.js
 ifinex-budget.js
