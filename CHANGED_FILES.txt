@@ -1,2 +1,13 @@
-v9.10 web: CHANGED ifinex-update.js (in-app update dialog restored + browser fallback), ifinex-version.json, bill-tracker.html (version label). Demo folder rebuilt.
-Upload everything: safe.
+iFiNeX v14.6 — files changed vs v14.4 (upload into the repo root, replace):
+bill-tracker.html
+ifinex-backup.js
+ifinex-budget.js
+ifinex-edit-plus.js
+ifinex-gdrive.js
+ifinex-reports.js
+ifinex-squad.js
+ifinex-standalone.js
+ifinex-update.js
+ifinex-version.json
+squad.html
+vendor/ifinex-local.js
