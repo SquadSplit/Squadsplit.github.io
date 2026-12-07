@@ -1,7 +1,8 @@
-iFiNeX v14.7 (cumulative vs v14.4) — upload into the website repo root, replace:
+iFiNeX v14.8 (cumulative vs v14.4) — upload into the website repo root, replace:
 bill-tracker.html
 ifinex-backup.js
 ifinex-budget.js
+ifinex-dash.js
 ifinex-edit-plus.js
 ifinex-gdrive.js
 ifinex-reports.js
