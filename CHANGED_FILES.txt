@@ -1,14 +1,2 @@
-iFiNeX v14.8 (cumulative vs v14.4) — upload into the website repo root, replace:
-bill-tracker.html
-ifinex-backup.js
-ifinex-budget.js
-ifinex-dash.js
-ifinex-edit-plus.js
-ifinex-gdrive.js
-ifinex-reports.js
-ifinex-squad.js
-ifinex-standalone.js
-ifinex-update.js
-ifinex-version.json
-squad.html
-vendor/ifinex-local.js
+v14.9 web: CHANGED bill-tracker.html, squad.html, start.html, ifinex-start.js, ifinex-update.js, ifinex-version.json, vendor/ifinex-local.js. No new files.
+Upload everything: safe.
